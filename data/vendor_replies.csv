@@ -1,0 +1,7 @@
+vendor_id,vendor_name,tier,question_id,domain,question,vendor_answer,evidence_attached
+VND-101,CloudPay Tokenization,Tier-1 (Critical),Q-01,Encryption,Is all sensitive data encrypted at rest using AES-256 or stronger?,"Yes, all production databases and S3 buckets are encrypted at rest with AWS KMS AES-256.",SOC2_TypeII_2026.pdf
+VND-101,CloudPay Tokenization,Tier-1 (Critical),Q-02,IAM & Access,Is phishing-resistant MFA enforced for 100% of administrative access?,"We plan to roll out MFA for remaining admin accounts in Q2 next year.",None
+VND-102,LogStream Analytics,Tier-1 (Critical),Q-03,Vulnerability Mgmt,Are critical CVEs remediated within 15 days?,"We usually try to patch critical issues when possible during maintenance windows.",None
+VND-102,LogStream Analytics,Tier-1 (Critical),Q-04,Incident Response,Do you commit to 24-hour breach notification for security incidents?,"Yes, Section 8.2 of our DPA mandates notification within 24 hours of confirmation.",IR_Policy_v4.pdf
+VND-103,MailChimp-Mock Marketing,Tier-3 (Low),Q-05,SOC 2 / Assurance,Do you maintain an annual SOC 2 Type II report?,"No, we do not currently have a SOC 2 report on the roadmap.",None
+VND-103,MailChimp-Mock Marketing,Tier-3 (Low),Q-06,Encryption,Is data in transit encrypted with TLS 1.2 or higher?,"Yes, TLS 1.3 is enforced across all public endpoints.",SSL_Labs_Report.pdf

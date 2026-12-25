@@ -1,0 +1,95 @@
+[
+  {
+    "vendor_id": "VND-101",
+    "vendor_name": "CloudPay Tokenization",
+    "tier": "Tier-1 (Critical)",
+    "question_id": "Q-01",
+    "domain": "Encryption",
+    "question": "Is all sensitive data encrypted at rest using AES-256 or stronger?",
+    "vendor_answer": "Yes, all production databases and S3 buckets are encrypted at rest with AWS KMS AES-256.",
+    "evidence_attached": "SOC2_TypeII_2026.pdf",
+    "has_evidence": true,
+    "confidence_score": 100,
+    "risk_flags": [],
+    "triage_status": "APPROVED"
+  },
+  {
+    "vendor_id": "VND-101",
+    "vendor_name": "CloudPay Tokenization",
+    "tier": "Tier-1 (Critical)",
+    "question_id": "Q-02",
+    "domain": "IAM & Access",
+    "question": "Is phishing-resistant MFA enforced for 100% of administrative access?",
+    "vendor_answer": "We plan to roll out MFA for remaining admin accounts in Q2 next year.",
+    "evidence_attached": "None",
+    "has_evidence": false,
+    "confidence_score": 40,
+    "risk_flags": [
+      "EVASIVE_OR_PLANNED_LANGUAGE (plan to, next year)",
+      "MISSING_EVIDENCE_FOR_TIER_1"
+    ],
+    "triage_status": "BLOCK_AND_ESCALATE"
+  },
+  {
+    "vendor_id": "VND-102",
+    "vendor_name": "LogStream Analytics",
+    "tier": "Tier-1 (Critical)",
+    "question_id": "Q-03",
+    "domain": "Vulnerability Mgmt",
+    "question": "Are critical CVEs remediated within 15 days?",
+    "vendor_answer": "We usually try to patch critical issues when possible during maintenance windows.",
+    "evidence_attached": "None",
+    "has_evidence": false,
+    "confidence_score": 40,
+    "risk_flags": [
+      "EVASIVE_OR_PLANNED_LANGUAGE (usually try, when possible)",
+      "MISSING_EVIDENCE_FOR_TIER_1"
+    ],
+    "triage_status": "BLOCK_AND_ESCALATE"
+  },
+  {
+    "vendor_id": "VND-102",
+    "vendor_name": "LogStream Analytics",
+    "tier": "Tier-1 (Critical)",
+    "question_id": "Q-04",
+    "domain": "Incident Response",
+    "question": "Do you commit to 24-hour breach notification for security incidents?",
+    "vendor_answer": "Yes, Section 8.2 of our DPA mandates notification within 24 hours of confirmation.",
+    "evidence_attached": "IR_Policy_v4.pdf",
+    "has_evidence": true,
+    "confidence_score": 100,
+    "risk_flags": [],
+    "triage_status": "APPROVED"
+  },
+  {
+    "vendor_id": "VND-103",
+    "vendor_name": "MailChimp-Mock Marketing",
+    "tier": "Tier-3 (Low)",
+    "question_id": "Q-05",
+    "domain": "SOC 2 / Assurance",
+    "question": "Do you maintain an annual SOC 2 Type II report?",
+    "vendor_answer": "No, we do not currently have a SOC 2 report on the roadmap.",
+    "evidence_attached": "None",
+    "has_evidence": false,
+    "confidence_score": 15,
+    "risk_flags": [
+      "EXPLICIT_NO_ANSWER",
+      "EVASIVE_OR_PLANNED_LANGUAGE (roadmap, do not currently)"
+    ],
+    "triage_status": "BLOCK_AND_ESCALATE"
+  },
+  {
+    "vendor_id": "VND-103",
+    "vendor_name": "MailChimp-Mock Marketing",
+    "tier": "Tier-3 (Low)",
+    "question_id": "Q-06",
+    "domain": "Encryption",
+    "question": "Is data in transit encrypted with TLS 1.2 or higher?",
+    "vendor_answer": "Yes, TLS 1.3 is enforced across all public endpoints.",
+    "evidence_attached": "SSL_Labs_Report.pdf",
+    "has_evidence": true,
+    "confidence_score": 100,
+    "risk_flags": [],
+    "triage_status": "APPROVED"
+  }
+]
